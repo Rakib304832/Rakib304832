@@ -51,5 +51,23 @@
     "x": "https://x.com/HRaki46262",
     "email": "mailto:h.rakib0000000000@gmail.com"
   },
+  "details": {
+    "education": [
+      "Diploma in Computer Science & Technology — Rangpur Polytechnic Institute",
+      "AI-Driven Full Stack Web Engineering, Programming Hero — Batch 14"
+    ],
+    "focus": "Building AI-powered web apps and sharpening full-stack skills with React, Next.js, Node.js, MongoDB and TypeScript.",
+    "availability": "Open to freelance work, internships and collaborations.",
+    "liveDemos": [
+      { "name": "User Manager", "url": "https://scintillating-parfait-c51647.netlify.app/" },
+      { "name": "SalonBook", "url": "https://salonbook-client-pi.vercel.app" },
+      { "name": "BazarDor", "url": "https://bazordo.netlify.app" },
+      { "name": "FitLog", "url": "https://remarkable-tiramisu-1f6f4a.netlify.app/workout" }
+    ],
+    "moreLinks": [
+      { "label": "Portfolio", "url": "https://rakibwebsite.netlify.app/" },
+      { "label": "Resume", "url": "https://drive.google.com/file/d/1LZLQoKoBg5sHCrw3LqMfPVCqgCXJFhtG/view?usp=sharing" }
+    ]
+  },
   "photo": "profile/avatar.jpg"
 }
