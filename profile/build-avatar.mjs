@@ -11,16 +11,19 @@ const config = JSON.parse(fs.readFileSync(path.join(root, 'profile/config.json')
 const INPUT = process.argv[2] || path.join(root, config.photo);
 const OUT_DIR = path.join(root, 'profile');
 const GRID = 40;
-// Crop tuned for this photo (864x617): head spans roughly y=60..365 around x=440.
-const CROP = { left: 260, top: 30, width: 360, height: 360 };
+// Face detected around x=440, y=129..330. Square crop keeps hair to chin
+// without the neck and surrounding background dominating the 40x40 grid.
+const CROP = { left: 310, top: 100, width: 260, height: 260 };
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
 fs.copyFileSync(INPUT, path.join(OUT_DIR, 'avatar.jpg'));
 
 const { data, info } = await sharp(INPUT)
   .extract(CROP)
+  .greyscale()
   .normalise()
-  .resize(GRID, GRID, { kernel: 'cubic', fit: 'fill' })
+  .linear(1.4, -60)
+  .resize(GRID, GRID, { kernel: 'lanczos3', fit: 'fill' })
   .removeAlpha()
   .raw()
   .toBuffer({ resolveWithObject: true });
@@ -32,9 +35,9 @@ for (let y = 0; y < info.height; y++) {
   const shadeRow = [];
   for (let x = 0; x < info.width; x++) {
     const i = (y * info.width + x) * info.channels;
-    const r = data[i], g = data[i + 1], b = data[i + 2];
-    row.push('#' + [r, g, b].map((v) => v.toString(16).padStart(2, '0')).join(''));
-    const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    const lum = info.channels === 1 ? data[i] : 0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2];
+    const hex = Math.round(lum).toString(16).padStart(2, '0').repeat(3);
+    row.push('#' + hex);
     // Bright background -> 0 (empty), dark hair/eyes -> 6 (full).
     shadeRow.push(Math.max(0, Math.min(6, 6 - Math.floor((lum / 256) * 7))));
   }
@@ -45,7 +48,7 @@ for (let y = 0; y < info.height; y++) {
 fs.writeFileSync(path.join(OUT_DIR, 'avatar-grid.json'), JSON.stringify(grid));
 fs.writeFileSync(path.join(OUT_DIR, 'avatar-shades.json'), JSON.stringify(shades));
 
-const raw = { raw: { width: GRID, height: GRID, channels: 3 } };
+const raw = { raw: { width: GRID, height: GRID, channels: info.channels } };
 await sharp(data, raw).png().toFile(path.join(OUT_DIR, 'avatar-40.png'));
 await sharp(data, raw).resize(800, 800, { kernel: 'nearest' }).png()
   .toFile(path.join(OUT_DIR, 'avatar-preview.png'));

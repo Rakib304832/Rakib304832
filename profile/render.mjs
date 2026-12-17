@@ -109,7 +109,7 @@ function header(theme) {
   out += `<g transform="translate(48 62)">`;
   shades.forEach((row, y) => row.forEach((v, x) => {
     const d = 120 + (x + y * 0.35) * 14;
-    out += `<rect x="${x * 8}" y="${y * 8}" width="7" height="7" rx="1.6" fill="${p.sq[v]}" class="cell" style="animation-delay:${d.toFixed(0)}ms"/>`;
+    out += `<rect x="${x * 9}" y="${y * 9}" width="8" height="8" rx="2" fill="${p.sq[v]}" class="cell" style="animation-delay:${d.toFixed(0)}ms"/>`;
   }));
   out += `</g>`;
   // Random contribution graph behind the name
