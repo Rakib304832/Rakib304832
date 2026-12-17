@@ -17,7 +17,9 @@ for (const file of files) {
 }
 
 const readme = fs.readFileSync(path.join(root, 'README.md'), 'utf8');
-const refs = [...readme.matchAll(/(?:src|srcset)="([^"]+)"/g)].map((m) => m[1]);
+const refs = [...readme.matchAll(/(?:src|srcset)="([^"]+)"/g)]
+  .map((m) => m[1])
+  .filter((ref) => !/^https?:\/\/|^data:/.test(ref));
 const missing = [...new Set(refs)].filter((ref) => !fs.existsSync(path.resolve(root, ref)));
 const brokenLinks = [...readme.matchAll(/<a href="([^"]+)">/g)]
   .map((m) => m[1])

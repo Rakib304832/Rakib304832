@@ -51,6 +51,11 @@
     "x": "https://x.com/HRaki46262",
     "email": "mailto:h.rakib0000000000@gmail.com"
   },
+  "legacyMarkdown": {
+    "enabled": true,
+    "file": "README.old.md",
+    "heading": "From the previous README"
+  },
   "details": {
     "education": [
       "Diploma in Computer Science & Technology — Rangpur Polytechnic Institute",
