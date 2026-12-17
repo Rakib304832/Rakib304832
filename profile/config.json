@@ -1,0 +1,55 @@
+{
+  "username": "Rakib304832",
+  "name": "RAKIB",
+  "role": "Full stack developer building clean, cinematic web apps",
+  "location": "Rangpur, Bangladesh",
+  "about": [
+    { "message": "building AI-powered full-stack web apps", "when": "today" },
+    { "message": "learning Next.js, Node.js and MongoDB", "when": "this week" },
+    { "message": "shipped SalonBook client + server", "when": "last month" },
+    { "message": "started with HTML and CSS", "when": "2024" }
+  ],
+  "stack": [
+    "React", "Next.js", "TypeScript", "JavaScript",
+    "Node.js", "Express", "MongoDB", "Tailwind",
+    "HTML5", "CSS3", "Git", "GitHub",
+    "Vercel", "Netlify", "Figma", "Docker"
+  ],
+  "projects": [
+    {
+      "name": "User Manager",
+      "repo": "Backend_project_with_UI",
+      "description": "Full-stack user manager with Next.js and Express 5.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Express", "MongoDB"]
+    },
+    {
+      "name": "SalonBook",
+      "repo": "salon-client",
+      "description": "Booking client for a salon, wired to a Vercel API.",
+      "language": "HTML",
+      "tags": ["React", "Vercel", "API"]
+    },
+    {
+      "name": "Jarvis",
+      "repo": "Jarvis-AI-agent",
+      "description": "Voice and text AI assistant that speaks Bengali or English.",
+      "language": "Python",
+      "tags": ["Python", "AI", "CLI"]
+    },
+    {
+      "name": "Portfolio",
+      "repo": "portfolio-website",
+      "description": "My personal site: clean layout, smooth motion, dark first.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Tailwind", "UI"]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/Rakib304832",
+    "linkedin": "https://bd.linkedin.com/in/rakib-hassan-3aa624440",
+    "x": "https://x.com/HRaki46262",
+    "email": "mailto:h.rakib0000000000@gmail.com"
+  },
+  "photo": "profile/avatar.jpg"
+}
