@@ -5,6 +5,72 @@
 </p>
 
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="Git log card listing four commit-style about-me lines" width="100%"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Sixteen technology cards with logos" width="100%"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="Statistics shown as block towers" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Language breakdown as a hundred squares" width="49%"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="A year of contributions with the longest streak highlighted" width="100%"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" alt="Projects section heading" width="100%"></picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/Rakib304832/Backend_project_with_UI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="User Manager repository card" width="49%"></picture></a>
+<a href="https://github.com/Rakib304832/salon-client"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="SalonBook client repository card" width="49%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Rakib304832/Jarvis-AI-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="Jarvis AI agent repository card" width="49%"></picture></a>
+<a href="https://github.com/Rakib304832/portfolio-website"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="Portfolio website repository card" width="49%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Rakib304832"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" alt="GitHub link button" width="23%"></picture></a>
+<a href="https://bd.linkedin.com/in/rakib-hassan-3aa624440"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" alt="LinkedIn link button" width="23%"></picture></a>
+<a href="https://x.com/HRaki46262"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-x-dark.svg"><img src="profile/cards/link-x-light.svg" alt="X link button" width="23%"></picture></a>
+<a href="mailto:h.rakib0000000000@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" alt="Email link button" width="23%"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Git push footer with progress squares" width="100%"></picture>
+</p>
+
+---
+
+## The useful bits, in plain text
+
+**Now:** Building AI-powered web apps and sharpening full-stack skills with React, Next.js, Node.js, MongoDB and TypeScript.
+
+**Education**
+- Diploma in Computer Science & Technology — Rangpur Polytechnic Institute
+- AI-Driven Full Stack Web Engineering, Programming Hero — Batch 14
+
+**Live demos & more:** [User Manager](https://scintillating-parfait-c51647.netlify.app/) · [SalonBook](https://salonbook-client-pi.vercel.app) · [BazarDor](https://bazordo.netlify.app) · [FitLog](https://remarkable-tiramisu-1f6f4a.netlify.app/workout) · [Portfolio](https://rakibwebsite.netlify.app/) · [Resume](https://drive.google.com/file/d/1LZLQoKoBg5sHCrw3LqMfPVCqgCXJFhtG/view?usp=sharing)
+
+**Availability:** Open to freelance work, internships and collaborations.
+
+---
+
+## From the previous README
+
+<img src="github_banner.png" alt="GitHub profile banner for Rakib" width="100%" />
+
+<h1 align="center">Hi 👋, I'm Rakib </h1>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=32&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=900&lines=Future+Full+Stack+Developer;Building+Modern+Web+Applications;React+%7C+Next.js+%7C+TypeScript;JavaScript+%7C+Node.js+%7C+MongoDB;Creating+Scalable+Digital+Products;Clean+UI+%26+Modern+UX;Problem+Solver+%26+Developer" alt="Animated text describing Rakib's web development skills" style="max-width:100%;height:auto;" />
+
+<p align="center">
   <strong>Full Stack Web Developer building scalable, AI-ready web applications.</strong>
 </p>
 
@@ -31,47 +97,6 @@ Hi! I'm **Rakib**, a passionate **Future Full Stack Developer** from Bangladesh 
 - 🚀 Open to internships, freelance work, and collaborative full-stack projects
 
 ---
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="Git log card listing four commit-style about-me lines" width="100%"></picture>
-</p>
-
-
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="Statistics shown as block towers" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Language breakdown as a hundred squares" width="49%"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="A year of contributions with the longest streak highlighted" width="100%"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" alt="Projects section heading" width="100%"></picture>
-</p>
-
-
-
----
-
-## The useful bits, in plain text
-
-**Now:** Building AI-powered web apps and sharpening full-stack skills with React, Next.js, Node.js, MongoDB and TypeScript.
-
-**Education**
-- Diploma in Computer Science & Technology — Rangpur Polytechnic Institute
-- AI-Driven Full Stack Web Engineering, Programming Hero — Batch 14
-
-**Live demos & more:** [User Manager](https://scintillating-parfait-c51647.netlify.app/) · [SalonBook](https://salonbook-client-pi.vercel.app) · [BazarDor](https://bazordo.netlify.app) · [FitLog](https://remarkable-tiramisu-1f6f4a.netlify.app/workout) · [Portfolio](https://rakibwebsite.netlify.app/) · [Resume](https://drive.google.com/file/d/1LZLQoKoBg5sHCrw3LqMfPVCqgCXJFhtG/view?usp=sharing)
-
-**Availability:** Open to freelance work, internships and collaborations.
-
----
-
-
-
-
 
 ## Tech Stack
 
